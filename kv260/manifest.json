@@ -1,0 +1,10 @@
+{
+  "core_id": "arcadia",
+  "name": "Emerson Arcadia 2001",
+  "category": "Console",
+  "repo": "KriSTer-devel/Arcadia_KriSTer",
+  "upstream_repo": "https://github.com/MiSTer-devel/Arcadia_MiSTer",
+  "upstream_commit": "b18a02f43b11",
+  "status": "PORTED + VERILATOR SV-LINT PASS (pending morning Vivado .bit.bin & KV260 HDMI test)",
+  "notes": "Fixed mixed-language ioctl_index[7:0] width mismatch & ADC_BUS inout."
+}
